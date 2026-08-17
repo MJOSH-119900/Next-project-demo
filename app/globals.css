@@ -1,0 +1,78 @@
+@import "tailwindcss";
+
+:root {
+   --background: #07111F;
+  --foreground: #F8FAFC; 
+}
+
+@theme inline {
+  /* --color-background: var(--background);
+  --color-foreground: var(--foreground); */
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #07111F;
+    --foreground: #F8FAFC;
+  }
+}
+
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: inter;
+  font-size: 1rem;
+  font-weight: 400;
+  line-height: 1.6;
+}
+
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: "Space Grotesk", sans-serif;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+}
+
+/* Hero Heading */
+h1 {
+  font-size: 2.25rem; 
+  font-weight: 700;
+}
+
+/* Section Heading */
+h2 {
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+
+/* Project / Major Card Heading */
+h3 {
+  font-size: 1.2rem; 
+  font-weight: 600;
+}
+
+/* Card Heading */
+h4 {
+  font-size: 1rem; /* 16px */
+  font-weight: 600;
+}
+
+/* Small Heading */
+h5 {
+  font-size: 0.875rem; /* 14px */
+  font-weight: 600;
+}
+
+/* Metadata Heading */
+h6 {
+  font-size: 0.75rem; /* 12px */
+  font-weight: 600;
+}
